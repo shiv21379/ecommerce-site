@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernStore - Quality Products, Exceptional Service</title>
+    <meta name="description" content="ModernStore offers premium products across Electronics, Fashion, Sports, and Home with exceptional service and great prices.">
+    <link rel="canonical" href="/">
+    <meta property="og:title" content="ModernStore - Quality Products, Exceptional Service">
+    <meta property="og:description" content="Shop premium products at great prices across top categories.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="/">
+    <meta property="og:image" content="/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ModernStore - Quality Products, Exceptional Service">
+    <meta name="twitter:description" content="Shop premium products at great prices across top categories.">
+    <meta name="theme-color" content="#21808d">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="logo">
+                        <h1>ModernStore</h1>
+                        <span>Quality Products, Exceptional Service</span>
+                    </div>
+                </div>
+                
+                <nav class="main-nav" role="navigation" aria-label="Primary">
+                    <a href="#" data-page="home" class="nav-link active">Home</a>
+                    <a href="#" data-page="products" class="nav-link">Products</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Categories</a>
+                        <div class="dropdown-menu">
+                            <a href="#" data-category="Electronics">Electronics</a>
+                            <a href="#" data-category="Fashion">Fashion</a>
+                            <a href="#" data-category="Sports & Outdoors">Sports & Outdoors</a>
+                            <a href="#" data-category="Home & Kitchen">Home & Kitchen</a>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="header-right">
+                    <div class="search-container">
+                        <input type="text" id="search-input" placeholder="Search products..." class="search-input">
+                        <button class="search-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="M21 21l-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                        <div class="search-suggestions hidden"></div>
+                    </div>
+                    
+                    <div class="header-actions">
+                        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color scheme" title="Toggle theme">
+                            <span class="theme-icon" aria-hidden="true"></span>
+                        </button>
+                        <button class="icon-btn" id="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                            <span class="badge" id="wishlist-count">0</span>
+                        </button>
+                        
+                        <button class="icon-btn" id="cart-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 3h2l.4 2m0 0L7.5 17H19l2.5-10H6.4zM7.5 17a1.5 1.5 0 1 0 3 0M16.5 17a1.5 1.5 0 1 0 3 0"></path>
+                            </svg>
+                            <span class="badge" id="cart-count">0</span>
+                        </button>
+                        
+                        <div class="account-menu">
+                            <button class="account-btn" id="account-btn" aria-haspopup="true" aria-expanded="false">
+                                <span class="account-avatar" id="account-avatar">A</span>
+                                <span class="account-label" id="account-label">Account</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline></svg>
+                            </button>
+                            <div class="account-dropdown hidden" id="account-dropdown" role="menu">
+                                <button class="account-item" data-action="goto-account" role="menuitem">My Account</button>
+                                <button class="account-item" data-action="orders" role="menuitem">Orders</button>
+                                <button class="account-item" data-action="logout" role="menuitem">Sign Out</button>
+                                <button class="account-item" data-action="login" role="menuitem">Sign In</button>
+                                <button class="account-item" data-action="signup" role="menuitem">Create Account</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+        <!-- Home Page -->
+        <section id="home-page" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Discover Amazing Products</h1>
+                        <p>Shop the latest collection of premium products with exceptional quality and unbeatable prices.</p>
+                        <button class="btn btn--primary btn--lg" data-page="products">Shop Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories Section -->
+            <section class="categories-section">
+                <div class="container">
+                    <h2>Shop by Category</h2>
+                    <div class="categories-grid" id="categories-grid">
+                        <!-- Categories will be dynamically loaded -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section class="featured-products">
+                <div class="container">
+                    <h2>Featured Products</h2>
+                    <div class="products-grid" id="featured-products-grid">
+                        <!-- Featured products will be dynamically loaded -->
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products-page" class="page">
+            <div class="container">
+                <div class="products-layout">
+                    <aside class="filters-sidebar">
+                        <div class="filter-section">
+                            <h3>Categories</h3>
+                            <div class="filter-options" id="category-filters">
+                                <!-- Category filters will be loaded -->
+                            </div>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h3>Price Range</h3>
+                            <div class="price-filter">
+                                <input type="range" id="price-min" min="0" max="300" value="0" class="price-slider">
+                                <input type="range" id="price-max" min="0" max="300" value="300" class="price-slider">
+                                <div class="price-display">
+                                    <span>$<span id="price-min-value">0</span> - $<span id="price-max-value">300</span></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h3>Brand</h3>
+                            <div class="filter-options" id="brand-filters">
+                                <!-- Brand filters will be loaded -->
+                            </div>
+                        </div>
+                        
+                        <div class="filter-section">
+                            <h3>Rating</h3>
+                            <div class="filter-options" id="rating-filters">
+                                <label><input type="checkbox" value="4"> 4+ Stars</label>
+                                <label><input type="checkbox" value="3"> 3+ Stars</label>
+                            </div>
+                        </div>
+                    </aside>
+                    
+                    <div class="products-main">
+                        <div class="products-header">
+                            <div class="products-info">
+                                <span id="products-count">0 products</span>
+                            </div>
+                            <div class="products-controls">
+                                <select id="sort-select" class="form-control">
+                                    <option value="default">Sort by</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Rating</option>
+                                    <option value="name">Name</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="products-grid" id="products-grid">
+                            <!-- Products will be dynamically loaded -->
+                        </div>
+                        
+                        <div class="load-more-container">
+                            <button class="btn btn--outline" id="load-more-btn">Load More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Account Page -->
+        <section id="account-page" class="page">
+            <div class="container">
+                <div class="account-container">
+                    <div id="login-form" class="auth-form">
+                        <h2>Sign In</h2>
+                        <form id="login-form-element">
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Sign In</button>
+                        </form>
+                        <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+                    </div>
+                    
+                    <div id="signup-form" class="auth-form hidden">
+                        <h2>Create Account</h2>
+                        <form id="signup-form-element">
+                            <div class="form-group">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Create Account</button>
+                        </form>
+                        <p>Already have an account? <a href="#" id="show-login">Sign In</a></p>
+                    </div>
+                    
+                    <div id="user-dashboard" class="user-dashboard hidden">
+                        <h2>My Account</h2>
+                        <div class="dashboard-grid">
+                            <div class="dashboard-card">
+                                <h3>Order History</h3>
+                                <div id="order-history">
+                                    <p>No orders yet</p>
+                                </div>
+                            </div>
+                            <div class="dashboard-card">
+                                <h3>Account Settings</h3>
+                                <p>Welcome back!</p>
+                                <button class="btn btn--outline" id="logout-btn">Sign Out</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Checkout Page -->
+        <section id="checkout-page" class="page">
+            <div class="container">
+                <div class="checkout-container">
+                    <div class="checkout-progress">
+                        <div class="progress-step active">1. Shipping</div>
+                        <div class="progress-step">2. Payment</div>
+                        <div class="progress-step">3. Review</div>
+                    </div>
+                    
+                    <div class="checkout-content">
+                        <div class="checkout-main">
+                            <div id="shipping-step" class="checkout-step active">
+                                <h3>Shipping Information</h3>
+                                <form id="shipping-form">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label class="form-label">First Name</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Last Name</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Address</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label class="form-label">City</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">State</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">ZIP Code</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <h4>Shipping Options</h4>
+                                    <div class="shipping-options" id="shipping-options">
+                                        <!-- Shipping options will be loaded -->
+                                    </div>
+                                    
+                                    <button type="button" class="btn btn--primary" id="next-to-payment">Continue to Payment</button>
+                                </form>
+                            </div>
+                            
+                            <div id="payment-step" class="checkout-step hidden">
+                                <h3>Payment Information</h3>
+                                <div class="payment-methods" id="payment-methods">
+                                    <!-- Payment methods will be loaded -->
+                                </div>
+                                
+                                <form id="payment-form" class="payment-form">
+                                    <div class="form-group">
+                                        <label class="form-label">Card Number</label>
+                                        <input type="text" class="form-control" placeholder="1234 5678 9012 3456">
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label class="form-label">Expiry Date</label>
+                                            <input type="text" class="form-control" placeholder="MM/YY">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">CVV</label>
+                                            <input type="text" class="form-control" placeholder="123">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="checkout-actions">
+                                        <button type="button" class="btn btn--outline" id="back-to-shipping">Back</button>
+                                        <button type="button" class="btn btn--primary" id="next-to-review">Review Order</button>
+                                    </div>
+                                </form>
+                            </div>
+                            
+                            <div id="review-step" class="checkout-step hidden">
+                                <h3>Order Review</h3>
+                                <div class="order-review">
+                                    <div class="review-items" id="review-items">
+                                        <!-- Order items will be loaded -->
+                                    </div>
+                                </div>
+                                
+                                <div class="checkout-actions">
+                                    <button type="button" class="btn btn--outline" id="back-to-payment">Back</button>
+                                    <button type="button" class="btn btn--primary" id="place-order">Place Order</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="order-summary">
+                            <h3>Order Summary</h3>
+                            <div class="summary-content" id="order-summary">
+                                <!-- Order summary will be loaded -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Confirmation Page -->
+        <section id="order-confirmation-page" class="page">
+            <div class="container">
+                <div class="confirmation-container">
+                    <div class="confirmation-success">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="success-icon">
+                            <path d="22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22,4 12,14.01 9,11.01"></polyline>
+                        </svg>
+                        <h2>Order Confirmed!</h2>
+                        <p>Your order has been placed successfully.</p>
+                        <div class="order-details" id="order-details">
+                            <!-- Order details will be loaded -->
+                        </div>
+                        <div class="confirmation-actions">
+                            <button class="btn btn--primary" data-page="home">Continue Shopping</button>
+                            <button class="btn btn--outline" id="track-order">Track Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div class="modal hidden" id="product-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-modal">×</button>
+            <div class="product-detail" id="product-detail">
+                <!-- Product details will be loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar hidden" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="close-cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0.00</span></strong>
+            </div>
+            <div class="cart-actions">
+                <button class="btn btn--outline btn--full-width" id="view-cart">View Cart</button>
+                <button class="btn btn--primary btn--full-width" id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Sidebar -->
+    <div class="wishlist-sidebar hidden" id="wishlist-sidebar">
+        <div class="wishlist-header">
+            <h3>Wishlist</h3>
+            <button class="wishlist-close" id="close-wishlist">×</button>
+        </div>
+        <div class="wishlist-items" id="wishlist-items">
+            <!-- Wishlist items will be loaded -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ModernStore</h4>
+                    <p>Quality Products, Exceptional Service</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+                        <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="products">Products</a></li>
+                        <li><a href="#" data-page="account">Account</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h5>Customer Service</h5>
+                    <ul>
+                        <li>Email: theayushvishwakarma@gmail.com</li>
+                        <li>Phone: (+91) 8418052019</li>
+                        <li>Address: DDUGU, Civil Lines, Gorakhpur - 273009</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe to get updates on new products and deals</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="form-control" required>
+                        <button type="submit" class="btn btn--primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Overlay -->
+    <div class="overlay hidden" id="overlay"></div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
