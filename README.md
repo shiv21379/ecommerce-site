@@ -33,7 +33,7 @@ It showcases best practices in online shopping experiences, including **dynamic 
 ---
 
 ## 🌐 Demo
-🔗 [Live Demo](https://your-demo-link.com)  
+🔗 [Live Demo](https://ecom-site-omega.vercel.app/)  
 
 ---
 
@@ -56,3 +56,4 @@ cd modern-ecommerce
 
 # Launch in browser
 open index.html
+
